@@ -31,6 +31,24 @@ test('content meets PRD counts, required expressions, and English-only constrain
     'ward off',
   ]);
 
+  assert.deepEqual(
+    ENGLISH_EXPRESSIONS.map((e) => e.meaning),
+    [
+      'visible, but nobody notices',
+      'to stay strong, valuable, or preserved for a long time',
+      'to keep away or protect against something bad',
+    ]
+  );
+
+  assert.deepEqual(
+    ENGLISH_EXPRESSIONS.map((e) => e.example),
+    [
+      'The protective science of Dancheong is hidden in plain sight right above your head on palace roofs.',
+      'Layers of natural mineral pigments helped Korean wooden palaces stand the test of time.',
+      'Dancheong helped ward off moisture and insects—and symbolically, bad luck too.',
+    ]
+  );
+
   // Verify zero Hangul characters appear in any educational copy
   const hangulRegex = /[\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]/;
   const serialized = JSON.stringify({

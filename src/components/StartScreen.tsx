@@ -18,7 +18,7 @@ export function StartScreen({ onBegin }: StartScreenProps) {
         <div className="order-2 flex flex-col justify-center lg:order-1 lg:col-span-6">
           <p className="mb-3 flex items-center gap-2 text-xs font-semibold tracking-wider text-jade-dark">
             <PineTreeIcon className="h-5 w-5 shrink-0 text-jade" />
-            <span>A Palace Field Guide for Exchange Students in Korea</span>
+            <span>For International Exchange Students in Their First Semester in Korea</span>
           </p>
 
           <h1
@@ -26,14 +26,14 @@ export function StartScreen({ onBegin }: StartScreenProps) {
             className="font-serif text-3xl leading-[1.15] font-semibold tracking-tight text-ink sm:text-4xl lg:text-[46px]"
           >
             <span className="block">Dancheong Decoded:</span>
-            <span className="mt-1 block text-jade-dark">More Than Meets the Eye</span>
+            <span className="mt-1 block text-jade-dark">Hidden in Plain Sight</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-ink-muted sm:text-lg">
-            Most visitors walk through Korean palaces thinking those bright jade-green and
-            vermilion-red rafters are purely royal decoration. In truth, traditional Dancheong
-            paintwork was engineered as protective mineral armor for Korean pine wood—helping
-            palaces survive rain, sunlight, and insects for centuries.
+            Most people think Dancheong is just colorful royal decoration, but its main purpose was
+            actually protecting the building. Layers of natural mineral pigments shielded pine wood
+            from moisture, sunlight, and insects—acting as a natural preservative that helped
+            palaces survive for centuries.
           </p>
 
           {/* Clean unboxed journey metadata (zero-pill discipline) */}

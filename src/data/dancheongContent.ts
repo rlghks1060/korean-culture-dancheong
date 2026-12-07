@@ -45,13 +45,13 @@ export const STORY_CARDS: StoryCard[] = [
     category: 'The Surprising Truth',
     title: 'Hidden in Plain Sight',
     lead: 'Look up beneath the sweeping eaves of a Korean palace.',
-    body: 'Most visitors assume those luminous bands of jade green and vermilion red—called Dancheong ("vermilion and blue-green")—exist purely as royal ornament. In reality, an ingenious system of traditional wood-preserving science has been hidden in plain sight above visitors\' heads for centuries.',
+    body: 'Most people think those luminous bands of jade green and vermilion red—called Dancheong ("vermilion and blue-green")—are just colorful royal decoration. The protective science of Dancheong is hidden in plain sight right above your head on palace roofs.',
     fieldNote:
-      'Palace halls were built from Korean red pine, a strong yet porous wood that needed reliable protection from Korea\'s harsh seasons.',
+      'Palace halls were built from Korean red pine, a strong yet porous wood that needed a natural preservative to survive Korea\'s harsh seasons.',
     figureCaption: 'Fig. 1 — Painted wooden eaves and rafters beneath a palace roofline.',
     featuredExpression: {
       phrase: 'hidden in plain sight',
-      meaning: 'easy to see, yet rarely noticed or understood for what it really is',
+      meaning: 'visible, but nobody notices',
     },
   },
   {
@@ -60,13 +60,13 @@ export const STORY_CARDS: StoryCard[] = [
     category: 'Wood-Preserving Science',
     title: 'Armor for Korean Pine',
     lead: 'Pine wood breathes, swells, and splits when left bare.',
-    body: 'Korea\'s climate swings from humid monsoon summers and intense UV sunlight to crisp, freezing winters. Unpainted timber absorbs rainwater, warps, and rots. By brushing on layered mineral primers and protective topcoats, craftsmen sealed the wood\'s surface so palace halls could stand the test of time.',
+    body: 'Korea\'s climate swings from humid monsoon summers and harsh UV sunlight to freezing winters. Left unpainted, soft pine beams warp, crack, and decay. Layers of natural mineral pigments helped Korean wooden palaces stand the test of time.',
     fieldNote:
       'Thick base coats also hid natural knots, pitch streaks, and small shrinkage cracks in raw pine rafters.',
     figureCaption: 'Fig. 2 — Cross-section of sealed pine timber deflecting rain, sun, and pests.',
     featuredExpression: {
       phrase: 'stand the test of time',
-      meaning: 'to remain strong, useful, or admired for a very long period',
+      meaning: 'to stay strong, valuable, or preserved for a long time',
     },
   },
   {
@@ -75,13 +75,13 @@ export const STORY_CARDS: StoryCard[] = [
     category: 'Natural Mineral Pigments',
     title: 'Earth, Stone, and Shell',
     lead: 'Traditional palace paint was ground from nature, never plastic.',
-    body: 'Master painters pulverized natural minerals—celadonite and malachite for jade green, cinnabar and iron-rich earth for vermilion red, yellow ochre, crushed clam shells for white, and pine soot for black—binding them with natural hide glue. Rich in copper and iron compounds, these mineral coats naturally helped ward off wood-boring insects and fungal decay.',
+    body: 'Master painters pulverized natural minerals—celadonite and malachite for jade green, cinnabar and iron-rich earth for vermilion red, yellow ochre, crushed clam shells for white, and pine soot for black—binding them with natural hide glue. Dancheong helped ward off moisture and insects—and symbolically, bad luck too.',
     fieldNote:
       'Celadonite green earth (noerok), prized for the signature jade base coat, created a breathable yet durable shield.',
     figureCaption: 'Fig. 3 — Ground mineral pigments, clam-shell white, and pine soot in ceramic bowls.',
     featuredExpression: {
       phrase: 'ward off',
-      meaning: 'to keep away or protect against something harmful or unwanted',
+      meaning: 'to keep away or protect against something bad',
     },
   },
   {
@@ -171,29 +171,29 @@ export const ENGLISH_EXPRESSIONS: EnglishExpression[] = [
   {
     id: 'hidden-in-plain-sight',
     phrase: 'hidden in plain sight',
-    meaning: 'Easy to see, yet rarely noticed or understood for what it really is.',
+    meaning: 'visible, but nobody notices',
     example:
-      'The palace\'s wooden armor has been hidden in plain sight above visitors\' heads for centuries.',
+      'The protective science of Dancheong is hidden in plain sight right above your head on palace roofs.',
     usageTip:
       'Use this idiom when something important sits right in front of people, yet its true meaning goes unnoticed.',
   },
   {
     id: 'stand-the-test-of-time',
     phrase: 'stand the test of time',
-    meaning: 'To remain strong, useful, or admired for a very long period.',
+    meaning: 'to stay strong, valuable, or preserved for a long time',
     example:
-      'Layered mineral pigments helped Joseon wooden halls stand the test of time.',
+      'Layers of natural mineral pigments helped Korean wooden palaces stand the test of time.',
     usageTip:
       'Ideal for describing buildings, traditions, or craft techniques that endure across centuries.',
   },
   {
     id: 'ward-off',
     phrase: 'ward off',
-    meaning: 'To keep away or protect against something harmful or unwanted.',
+    meaning: 'to keep away or protect against something bad',
     example:
-      'Copper-rich mineral pigments helped ward off wood-boring insects and moisture.',
+      'Dancheong helped ward off moisture and insects—and symbolically, bad luck too.',
     usageTip:
-      'A useful phrasal verb for defending against pests, bad weather, illness, or misfortune.',
+      'A useful phrasal verb for defending against pests, bad weather, illness, or bad luck.',
   },
 ];
 
