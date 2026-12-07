@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-hanji: #FAF6EE;
+  --color-hanji-surface: #F3ECE0;
+  --color-hanji-card: #FFFDF9;
+  --color-hanji-border: #DFD5C5;
+
+  --color-jade: #1F6B57;
+  --color-jade-dark: #154E3F;
+  --color-jade-soft: #E5F0EC;
+
+  --color-vermilion: #C23B2B;
+  --color-vermilion-dark: #9E2B1E;
+  --color-vermilion-soft: #FAEBE8;
+
+  --color-ochre: #B58328;
+  --color-ochre-soft: #F7EFE0;
+
+  --color-ink: #1F2421;
+  --color-ink-muted: #525B55;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-hanji);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Subtle archival hanji paper grain background */
+.hanji-paper {
+  background-color: var(--color-hanji);
+  background-image:
+    radial-gradient(rgba(181, 131, 40, 0.045) 1px, transparent 0),
+    radial-gradient(rgba(31, 107, 87, 0.035) 1px, transparent 0);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+@keyframes slideFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-right {
+  animation: slideFromRight 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-slide-left {
+  animation: slideFromLeft 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-fade-rise {
+  animation: fadeRise 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

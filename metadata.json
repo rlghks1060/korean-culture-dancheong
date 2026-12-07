@@ -1,0 +1,6 @@
+{
+  "name": "Dancheong Decoded",
+  "description": "Discover the hidden wood-preserving science, natural mineral pigments, five-color symbolism, and English expressions behind traditional Korean Dancheong paintwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

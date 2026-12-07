@@ -1,11 +1,28 @@
-<div align="center">
+# Dancheong Decoded
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A mobile-friendly React + Vite storybook web app teaching international exchange students in Korea about the wood-preserving science, natural mineral pigments, five-color symbolism, architectural history, and English expressions behind traditional Korean Dancheong paintwork.
 
-  <h1>Built with AI Studio</h2>
+## Deploying to Vercel
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+This project is pre-configured for Vercel with `vercel.json`:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Push this repository to GitHub, GitLab, or Bitbucket.
+2. Import the repository in [Vercel](https://vercel.com/new).
+3. Keep the detected defaults:
+   - **Framework Preset:** Vite
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `dist`
+4. Click **Deploy** (no environment variables are required).
 
-</div>
+### Serverless Functions (`/api`)
+
+The app runs entirely in the React frontend (`src/`) and does not require a dedicated Express server. A starter Vercel serverless endpoint is included at `api/health.ts` (`GET /api/health`), and `vercel.json` preserves all `/api/*` routes while rewriting frontend routes to `index.html`.
+
+## Local Development
+
+```bash
+npm install
+npm run dev
+npm run test
+npm run build
+```
